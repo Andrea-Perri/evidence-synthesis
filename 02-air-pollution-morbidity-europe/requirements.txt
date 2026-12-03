@@ -1,0 +1,4 @@
+# tested with numpy 2.5, pandas 3.0, matplotlib 3.11
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7

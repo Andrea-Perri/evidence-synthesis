@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: >-
+  If you reuse this code, please cite the article that goes with the folder you used
+  (each project README gives the reference) and, if useful, this repository.
+title: "Evidence synthesis and clinical data analysis: code from published studies"
+type: software
+authors:
+  - family-names: Perri
+    given-names: Andrea
+    affiliation: "Institute of Translational Pharmacology, National Research Council of Italy (CNR-IFT), Palermo; University of Palermo"
+license: MIT
+keywords:
+  - meta-analysis
+  - systematic review
+  - respiratory health
+  - air pollution
+  - psychometrics
+  - NLP

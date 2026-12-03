@@ -1,0 +1,20 @@
+# inputs are not distributed (clinical / questionnaire data, extraction sheets)
+data/
+# everything the scripts produce
+output/
+out/
+fig/
+cache/
+output_paper/
+*.png
+*.pdf
+*.csv
+*.xlsx
+*.docx
+*.html
+results_section.md
+# Python / Jupyter / R
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+.RData
